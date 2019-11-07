@@ -12,6 +12,6 @@ Estudiantes:
 
 Brayan León Urbina – 2018234632
 
-Yerald Salazar
+Yerald Salazar - 2018099115
 
 II Semestre 2019
