@@ -1,0 +1,1 @@
+![](https://github.com/brayan156/tecvszombies/blob/master/Imagenes_wiki_p2/diagramas.jpg)
