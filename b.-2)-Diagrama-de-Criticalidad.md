@@ -1,1 +1,1 @@
-![](https://github.com/brayan156/tecvszombies/blob/master/Imagenes_wiki_p2/Criticalidad.jpg)
+![](https://github.com/brayan156/tecvszombies/blob/master/Imagenes_wiki_p2/Criticalidad%20(1).jpg)
